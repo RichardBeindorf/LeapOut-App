@@ -4,7 +4,7 @@ const nextConfig = {
     styledComponents: true,
   },
   reactStrictMode: true,
-  webpack(config) {
+  turbopack(config) {
     config.module.rules.push({
       test: /\.svg$/i,
       issuer: /\.[jt]sx?$/,
